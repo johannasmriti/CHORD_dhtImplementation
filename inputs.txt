@@ -1,0 +1,49 @@
+1. Add nodes to the network using the join function, 𝒎 = 𝟖
+add n0 0
+add n1 30
+add n2 65
+add n3 110
+add n4 160
+add n5 230
+join n0 -1
+join n1
+join n2
+join n3
+join n4
+join n5
+circle
+
+
+2. Print finger table of all nodes 
+print_all
+
+
+3. Insert keys and add new node joins 
+insert n0 3 3
+insert n1 200
+insert n2 123
+insert n3 45 3
+insert n4 99
+insert n2 60 10
+insert n0 50 8
+insert n3 100 5
+insert n3 101 4
+insert n3 102 6
+insert n5 240 8
+insert n5 250 10
+
+3.1 Print keys that stored in each node 
+find_all
+
+3.2 Print migrated keys 
+add n6 100
+join n6
+circle
+
+
+4. Lookup keys
+lookup_all n0 n2 n6
+
+
+5. Leave
+leave n2
